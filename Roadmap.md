@@ -21,4 +21,4 @@
 
 * Allow user create template of tasks that he could load at any time
 
-* Smart suggestions on tab
+* ~~Smart suggestions on tab~~ **ADDED**
