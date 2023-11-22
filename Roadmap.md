@@ -5,7 +5,7 @@
     * ASCII Table like github activity with tasks
     * Average tasks/day counter
 
-* History of tasks
+* ~~History of tasks~~ **Simple realization added**
 
 * Filter tasks by color/name/deadline
 
